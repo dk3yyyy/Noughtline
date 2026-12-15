@@ -830,7 +830,7 @@
 .mini-quest-mark { color: var(--accent); font-size: 10.5px; min-width: 40px; text-align: right; }
 .mini-quest-mark.is-ready { font-weight: 500; }
 
-.boost-panel { background: var(--accent-soft); }
+.boost-panel { background: var(--accent-soft); align-self: start; }
 .boost-line { display: flex; align-items: center; gap: 8px; color: var(--accent); font-size: 12.5px; font-weight: 500; }
 .boost-panel .rail-copy { color: var(--muted); }
 
